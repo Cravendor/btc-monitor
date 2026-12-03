@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T18:31:30.464979+00:00",
+  "updated_at": "2026-12-03T19:14:51.929293+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -9,13 +9,13 @@
     "5m": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "bearish",
+      "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "aligned",
+      "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 51861.6,
+      "candle_close_price": 51870.6,
       "closed_candles": 99,
-      "observed_at": "2026-12-03T18:25:00+00:00",
+      "observed_at": "2026-12-03T19:10:00+00:00",
       "error": null
     },
     "15m": {
@@ -25,21 +25,21 @@
       "confidence": "low",
       "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 52099.2,
+      "candle_close_price": 51832.3,
       "closed_candles": 99,
-      "observed_at": "2026-12-03T18:15:00+00:00",
+      "observed_at": "2026-12-03T19:00:00+00:00",
       "error": null
     },
     "30m": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "neutral",
+      "grade": "slightly_bearish",
       "confidence": "low",
-      "evidence_state": "partial_direction",
+      "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 52786.8,
+      "candle_close_price": 51832.3,
       "closed_candles": 99,
-      "observed_at": "2026-12-03T18:00:00+00:00",
+      "observed_at": "2026-12-03T19:00:00+00:00",
       "error": null
     },
     "1h": {
@@ -49,9 +49,9 @@
       "confidence": "low",
       "evidence_state": "conflicting",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 52786.8,
+      "candle_close_price": 51832.3,
       "closed_candles": 99,
-      "observed_at": "2026-12-03T18:00:00+00:00",
+      "observed_at": "2026-12-03T19:00:00+00:00",
       "error": null
     },
     "4h": {
