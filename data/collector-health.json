@@ -1,52 +1,47 @@
 {
   "schema_version": 3,
   "coverage_24h": {
-    "window_start": "2026-12-02T22:13:07.649261+00:00",
-    "window_end": "2026-12-03T22:13:07.649261+00:00",
+    "window_start": "2026-12-02T23:33:07.672878+00:00",
+    "window_end": "2026-12-03T23:33:07.672878+00:00",
     "first_retained_at": "2026-10-22T15:34:27.047744+00:00",
     "interval_seconds": 1800,
     "expected_snapshots": 48,
-    "observed_snapshots": 39,
-    "observed_intervals": 37,
+    "observed_snapshots": 38,
+    "observed_intervals": 38,
     "history_unavailable_intervals": 0,
-    "missing_measurement_intervals": 11,
-    "coverage_percent": 77.1,
+    "missing_measurement_intervals": 10,
+    "coverage_percent": 79.2,
     "max_observed_gap_seconds": 6866,
     "max_window_gap_seconds": 6866,
     "status": "gaps_detected"
   },
-  "checked_at": "2026-12-03T22:13:07.649261+00:00",
-  "last_snapshot_at": "2026-12-03T22:13:04.884432+00:00",
-  "age_seconds": 3,
+  "checked_at": "2026-12-03T23:33:07.672878+00:00",
+  "last_snapshot_at": "2026-12-03T23:33:03.355136+00:00",
+  "age_seconds": 4,
   "max_age_seconds": 3600,
   "status": "current",
   "analysis_quality": {
     "current": {
       "schema_version": 1,
-      "checked_at": "2026-12-03T22:13:07.649261+00:00",
-      "measurement_at": "2026-12-03T22:11:50.310855+00:00",
+      "checked_at": "2026-12-03T23:33:07.672878+00:00",
+      "measurement_at": "2026-12-03T23:09:46.733914+00:00",
       "valid_until": "2026-12-04T00:00:00+00:00",
       "scenario_processing": "consistent",
-      "status": "degraded",
+      "status": "ready_for_scoped_report",
       "price_structure": "available",
-      "bitget_interval_delta": "unavailable",
+      "bitget_interval_delta": "available",
       "verified_delta_markets": [
-        "spot"
+        "spot",
+        "usdt_futures"
       ],
       "macro_cycle_verdict": "requires_separate_macro_evidence",
-      "issues": [
-        {
-          "code": "cvd_usdt_futures",
-          "detail": "time_budget_exhausted",
-          "action": "Controleer historische pagina\u2019s en volumeverschil; herprobeer via bestaande NAS-upload."
-        }
-      ],
+      "issues": [],
       "interpretation": "Gebruik geldige onderdelen met hun eigen scope; ontbrekend is geen neutraal oordeel."
     },
     "recurring_blockers": [
       {
         "code": "cvd_usdt_futures",
-        "affected_closed_intervals": 3,
+        "affected_closed_intervals": 2,
         "action": "Terugkerende blokkade: onderzoek en volg herstel; niet alleen ONTBREEKT herhalen."
       }
     ],
