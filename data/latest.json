@@ -1,19 +1,19 @@
 {
   "feed_schema_version": 1,
-  "updated_at": "2026-12-04T10:27:12.242533+00:00",
+  "updated_at": "2026-12-04T10:16:26.403368+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
   "order": "newest_first",
   "measurements": [
     {
-      "collection_source": "nas",
+      "collection_source": "github_fallback",
       "schema_version": 2,
       "exchange": "bitget",
       "market": "USDT-FUTURES",
       "symbol": "BTCUSDT",
-      "started_at": "2026-12-04T10:08:40.831329+00:00",
-      "finished_at": "2026-12-04T10:08:46.883804+00:00",
+      "started_at": "2026-12-04T10:16:22.585018+00:00",
+      "finished_at": "2026-12-04T10:16:26.325094+00:00",
       "status": "ok",
       "metrics": {
         "futures_price": {
@@ -21,96 +21,96 @@
           "status": "ok",
           "data": {
             "symbol": "BTCUSDT",
-            "lastPr": "50443.2",
-            "askPr": "50443.2",
-            "bidPr": "50443.1",
-            "bidSz": "0.5721",
-            "askSz": "1.7309",
+            "lastPr": "50636.8",
+            "askPr": "50636.8",
+            "bidPr": "50636.7",
+            "bidSz": "0.4413",
+            "askSz": "4.0154",
             "high24h": "55035.9",
             "low24h": "50067.1",
-            "ts": "1796378921527",
-            "change24h": "-0.06487",
-            "baseVolume": "198909.0038",
-            "quoteVolume": "10420750442.79097",
-            "usdtVolume": "10420750442.79097",
+            "ts": "1796379382901",
+            "change24h": "-0.05639",
+            "baseVolume": "198123.9173",
+            "quoteVolume": "10376541717.73566",
+            "usdtVolume": "10376541717.73566",
             "openUtc": "52820.1",
-            "changeUtc24h": "-0.04553",
-            "indexPrice": "50455.5330434782608694",
-            "fundingRate": "-0.000002",
-            "holdingAmount": "38458.06040000045",
+            "changeUtc24h": "-0.04107",
+            "indexPrice": "50671.486521739130435",
+            "fundingRate": "-0.000003",
+            "holdingAmount": "38336.591100000454",
             "deliveryStartTime": null,
             "deliveryTime": null,
             "deliveryStatus": "",
-            "open24h": "53942.3",
-            "markPrice": "50412.9"
+            "open24h": "53662.6",
+            "markPrice": "50644.9"
           },
           "error": null,
           "attempts": 1,
-          "observed_at": "2026-12-04T10:08:40.831367+00:00"
+          "observed_at": "2026-12-04T10:16:22.585032+00:00"
         },
         "open_interest": {
           "url": "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
           "status": "ok",
           "data": {
             "symbol": "BTCUSDT",
-            "lastPr": "50453.1",
-            "askPr": "50453.1",
-            "bidPr": "50453",
-            "bidSz": "1.3802",
-            "askSz": "0.004",
+            "lastPr": "50636.8",
+            "askPr": "50636.8",
+            "bidPr": "50636.7",
+            "bidSz": "0.4413",
+            "askSz": "4.0154",
             "high24h": "55035.9",
             "low24h": "50067.1",
-            "ts": "1796378921845",
-            "change24h": "-0.06468",
-            "baseVolume": "198909.0038",
-            "quoteVolume": "10420750442.79097",
-            "usdtVolume": "10420750442.79097",
+            "ts": "1796379383089",
+            "change24h": "-0.05639",
+            "baseVolume": "198123.9173",
+            "quoteVolume": "10376541717.73566",
+            "usdtVolume": "10376541717.73566",
             "openUtc": "52820.1",
-            "changeUtc24h": "-0.04553",
-            "indexPrice": "50473.3678260869565205",
-            "fundingRate": "-0.000002",
-            "holdingAmount": "38457.027600000449",
+            "changeUtc24h": "-0.04107",
+            "indexPrice": "50671.486521739130435",
+            "fundingRate": "-0.000003",
+            "holdingAmount": "38336.591100000454",
             "deliveryStartTime": null,
             "deliveryTime": null,
             "deliveryStatus": "",
-            "open24h": "53942.3",
-            "markPrice": "50453.1"
+            "open24h": "53662.6",
+            "markPrice": "50644.9"
           },
           "error": null,
           "attempts": 1,
-          "observed_at": "2026-12-04T10:08:41.651662+00:00"
+          "observed_at": "2026-12-04T10:16:22.974832+00:00"
         },
         "funding": {
           "url": "https://api.bitget.com/api/v2/mix/market/ticker?symbol=BTCUSDT&productType=USDT-FUTURES",
           "status": "ok",
           "data": {
             "symbol": "BTCUSDT",
-            "lastPr": "50453.1",
-            "askPr": "50453.1",
-            "bidPr": "50453",
-            "bidSz": "1.3802",
-            "askSz": "0.004",
+            "lastPr": "50632.8",
+            "askPr": "50632.9",
+            "bidPr": "50632.8",
+            "bidSz": "2.9436",
+            "askSz": "0.1",
             "high24h": "55035.9",
             "low24h": "50067.1",
-            "ts": "1796378922136",
-            "change24h": "-0.06468",
-            "baseVolume": "198909.0038",
-            "quoteVolume": "10420750442.79097",
-            "usdtVolume": "10420750442.79097",
+            "ts": "1796379383303",
+            "change24h": "-0.05646",
+            "baseVolume": "198124.2319",
+            "quoteVolume": "10376557651.6901",
+            "usdtVolume": "10376557651.6901",
             "openUtc": "52820.1",
-            "changeUtc24h": "-0.04553",
-            "indexPrice": "50473.3678260869565205",
-            "fundingRate": "-0.000002",
-            "holdingAmount": "38457.027600000449",
+            "changeUtc24h": "-0.04133",
+            "indexPrice": "50670.5734782608695655",
+            "fundingRate": "-0.000003",
+            "holdingAmount": "38336.591100000454",
             "deliveryStartTime": null,
             "deliveryTime": null,
             "deliveryStatus": "",
-            "open24h": "53942.3",
-            "markPrice": "50453.1"
+            "open24h": "53662.6",
+            "markPrice": "50642.5"
           },
           "error": null,
           "attempts": 1,
-          "observed_at": "2026-12-04T10:08:41.974565+00:00"
+          "observed_at": "2026-12-04T10:16:23.163327+00:00"
         },
         "candles_4h": {
           "url": "https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=4H&limit=100",
@@ -1014,34 +1014,34 @@
             "interval": "4H"
           },
           "attempts": 1,
-          "observed_at": "2026-12-04T10:08:42.258875+00:00"
+          "observed_at": "2026-12-04T10:16:23.385296+00:00"
         },
         "orderbook_depth": {
           "url": "https://api.bitget.com/api/v2/mix/market/merge-depth?symbol=BTCUSDT&productType=USDT-FUTURES&precision=scale0&limit=100",
           "status": "ok",
           "data": {
-            "source_ts_ms": 1796378922803,
-            "mid_usdt": 50438.75,
-            "spread_bps": 0.01982602661759476,
+            "source_ts_ms": 1796379383747,
+            "mid_usdt": 50646.05,
+            "spread_bps": 0.019744876451084498,
             "bands_pct": {
               "0.1": {
-                "bid_notional_usdt": 2106819.2882399997,
-                "ask_notional_usdt": 10681431.57623,
-                "imbalance": -0.6705070442286297,
+                "bid_notional_usdt": 2257765.6956599997,
+                "ask_notional_usdt": 2026271.54348,
+                "imbalance": 0.05403644722436425,
                 "bid_band_covered": false,
                 "ask_band_covered": false
               },
               "0.5": {
-                "bid_notional_usdt": 2106819.2882399997,
-                "ask_notional_usdt": 10681431.57623,
-                "imbalance": -0.6705070442286297,
+                "bid_notional_usdt": 2257765.6956599997,
+                "ask_notional_usdt": 2026271.54348,
+                "imbalance": 0.05403644722436425,
                 "bid_band_covered": false,
                 "ask_band_covered": false
               },
               "1.0": {
-                "bid_notional_usdt": 2106819.2882399997,
-                "ask_notional_usdt": 10681431.57623,
-                "imbalance": -0.6705070442286297,
+                "bid_notional_usdt": 2257765.6956599997,
+                "ask_notional_usdt": 2026271.54348,
+                "imbalance": 0.05403644722436425,
                 "bid_band_covered": false,
                 "ask_band_covered": false
               }
@@ -1051,17 +1051,17 @@
             "scope": "Returned levels only; incomplete bands are lower bounds, not full market depth."
           },
           "attempts": 1,
-          "observed_at": "2026-12-04T10:08:42.605728+00:00"
+          "observed_at": "2026-12-04T10:16:23.576702+00:00"
         },
         "spot_price": {
           "url": "https://api.bitget.com/api/v2/spot/market/tickers?symbol=BTCUSDT",
           "status": "ok",
           "data": {
-            "price_usdt": 50469.08,
-            "source_ts_ms": 1796378922822
+            "price_usdt": 50666.34,
+            "source_ts_ms": 1796379382755
           },
           "attempts": 1,
-          "observed_at": "2026-12-04T10:08:42.953048+00:00"
+          "observed_at": "2026-12-04T10:16:23.858222+00:00"
         },
         "stablecoins": {
           "status": "ok",
@@ -1070,18 +1070,18 @@
               "url": "https://api.exchange.coinbase.com/products/USDT-USD/ticker",
               "status": "ok",
               "data": {
-                "price_usd": 0.9984,
-                "depeg_pct": -0.16000000000000458,
-                "source_time": "2026-12-04T10:08:41.952674031Z"
+                "price_usd": 0.99841,
+                "depeg_pct": -0.15899999999999803,
+                "source_time": "2026-12-04T10:16:13.332517446Z"
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:43.386872+00:00"
+              "observed_at": "2026-12-04T10:16:24.146046+00:00"
             },
             "USDC": {
               "status": "ok",
               "data": {
-                "price_usd": 0.9996579839999999,
-                "depeg_pct": -0.034201600000005605,
+                "price_usd": 0.9996480283999999,
+                "depeg_pct": -0.03519716000001116,
                 "method": "Bitget USDC-USDT times Coinbase USDT-USD"
               },
               "sources": {
@@ -1089,22 +1089,22 @@
                   "url": "https://api.bitget.com/api/v2/spot/market/tickers?symbol=USDCUSDT",
                   "status": "ok",
                   "data": {
-                    "price_usdt": 1.00126,
-                    "source_ts_ms": 1796378922825
+                    "price_usdt": 1.00124,
+                    "source_ts_ms": 1796379382757
                   },
                   "attempts": 1,
-                  "observed_at": "2026-12-04T10:08:43.448416+00:00"
+                  "observed_at": "2026-12-04T10:16:24.224414+00:00"
                 },
                 "usdt": {
                   "url": "https://api.exchange.coinbase.com/products/USDT-USD/ticker",
                   "status": "ok",
                   "data": {
-                    "price_usd": 0.9984,
-                    "depeg_pct": -0.16000000000000458,
-                    "source_time": "2026-12-04T10:08:41.952674031Z"
+                    "price_usd": 0.99841,
+                    "depeg_pct": -0.15899999999999803,
+                    "source_time": "2026-12-04T10:16:13.332517446Z"
                   },
                   "attempts": 1,
-                  "observed_at": "2026-12-04T10:08:43.386872+00:00"
+                  "observed_at": "2026-12-04T10:16:24.146046+00:00"
                 }
               }
             }
@@ -1114,51 +1114,51 @@
         "coinbase_premium_proxy": {
           "status": "ok",
           "data": {
-            "premium_pct": -0.008631903549038977,
+            "premium_pct": -0.0004952367986144068,
             "method": "Coinbase BTC-USD versus Bitget BTC-USDT converted using Coinbase USDT-USD; proxy, not standard Coinbase/Binance index.",
-            "max_source_skew_seconds": 0.869326114654541
+            "max_source_skew_seconds": 10.102760076522827
           },
           "sources": {
             "spot": {
               "url": "https://api.bitget.com/api/v2/spot/market/tickers?symbol=BTCUSDT",
               "status": "ok",
               "data": {
-                "price_usdt": 50469.08,
-                "source_ts_ms": 1796378922822
+                "price_usdt": 50666.34,
+                "source_ts_ms": 1796379382755
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:42.953048+00:00"
+              "observed_at": "2026-12-04T10:16:23.858222+00:00"
             },
             "coinbase": {
               "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
               "status": "ok",
               "data": {
-                "price_usd": 50383.98,
-                "source_time": "2026-12-04T10:08:42.636285052Z"
+                "price_usd": 50585.53,
+                "source_time": "2026-12-04T10:16:23.435277791Z"
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:43.272250+00:00"
+              "observed_at": "2026-12-04T10:16:24.037737+00:00"
             },
             "usdt": {
               "url": "https://api.exchange.coinbase.com/products/USDT-USD/ticker",
               "status": "ok",
               "data": {
-                "price_usd": 0.9984,
-                "depeg_pct": -0.16000000000000458,
-                "source_time": "2026-12-04T10:08:41.952674031Z"
+                "price_usd": 0.99841,
+                "depeg_pct": -0.15899999999999803,
+                "source_time": "2026-12-04T10:16:13.332517446Z"
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:43.386872+00:00"
+              "observed_at": "2026-12-04T10:16:24.146046+00:00"
             }
           }
         },
         "futures_basis": {
           "status": "ok",
           "data": {
-            "basis_pct": -0.08449627009493588,
-            "mark_price_usdt": 50412.9,
-            "index_price_usdt": 50455.53304347826,
-            "source_ts_ms": 1796378921527,
+            "basis_pct": -0.05246840691701671,
+            "mark_price_usdt": 50644.9,
+            "index_price_usdt": 50671.48652173913,
+            "source_ts_ms": 1796379382901,
             "method": "Bitget perpetual mark/index premium; not dated futures annualised basis."
           },
           "sources": {
@@ -1167,32 +1167,32 @@
               "status": "ok",
               "data": {
                 "symbol": "BTCUSDT",
-                "lastPr": "50443.2",
-                "askPr": "50443.2",
-                "bidPr": "50443.1",
-                "bidSz": "0.5721",
-                "askSz": "1.7309",
+                "lastPr": "50636.8",
+                "askPr": "50636.8",
+                "bidPr": "50636.7",
+                "bidSz": "0.4413",
+                "askSz": "4.0154",
                 "high24h": "55035.9",
                 "low24h": "50067.1",
-                "ts": "1796378921527",
-                "change24h": "-0.06487",
-                "baseVolume": "198909.0038",
-                "quoteVolume": "10420750442.79097",
-                "usdtVolume": "10420750442.79097",
+                "ts": "1796379382901",
+                "change24h": "-0.05639",
+                "baseVolume": "198123.9173",
+                "quoteVolume": "10376541717.73566",
+                "usdtVolume": "10376541717.73566",
                 "openUtc": "52820.1",
-                "changeUtc24h": "-0.04553",
-                "indexPrice": "50455.5330434782608694",
-                "fundingRate": "-0.000002",
-                "holdingAmount": "38458.06040000045",
+                "changeUtc24h": "-0.04107",
+                "indexPrice": "50671.486521739130435",
+                "fundingRate": "-0.000003",
+                "holdingAmount": "38336.591100000454",
                 "deliveryStartTime": null,
                 "deliveryTime": null,
                 "deliveryStatus": "",
-                "open24h": "53942.3",
-                "markPrice": "50412.9"
+                "open24h": "53662.6",
+                "markPrice": "50644.9"
               },
               "error": null,
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:40.831367+00:00"
+              "observed_at": "2026-12-04T10:16:22.585032+00:00"
             }
           }
         },
@@ -1204,24 +1204,6 @@
               "status": "ok",
               "data": {
                 "candles": [
-                  {
-                    "open_time_ms": 1796349000000,
-                    "open": 52554.0,
-                    "high": 52731.0,
-                    "low": 52490.6,
-                    "close": 52676.9,
-                    "base_volume_btc": 261.9417,
-                    "quote_volume_usdt": 13787249.46762
-                  },
-                  {
-                    "open_time_ms": 1796349300000,
-                    "open": 52676.9,
-                    "high": 52819.0,
-                    "low": 52492.3,
-                    "close": 52516.6,
-                    "base_volume_btc": 248.0053,
-                    "quote_volume_usdt": 13067823.77625
-                  },
                   {
                     "open_time_ms": 1796349600000,
                     "open": 52516.6,
@@ -2094,6 +2076,24 @@
                     "close": 50597.2,
                     "base_volume_btc": 160.0502,
                     "quote_volume_usdt": 8086357.47816
+                  },
+                  {
+                    "open_time_ms": 1796378700000,
+                    "open": 50597.2,
+                    "high": 50601.9,
+                    "low": 50354.1,
+                    "close": 50436.8,
+                    "base_volume_btc": 297.2412,
+                    "quote_volume_usdt": 14992917.04174
+                  },
+                  {
+                    "open_time_ms": 1796379000000,
+                    "open": 50436.8,
+                    "high": 50513.4,
+                    "low": 50354.1,
+                    "close": 50393.2,
+                    "base_volume_btc": 127.0543,
+                    "quote_volume_usdt": 6404871.69001
                   }
                 ],
                 "interval": "5m",
@@ -2101,21 +2101,21 @@
                 "gap_count": 0
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:44.118006+00:00",
+              "observed_at": "2026-12-04T10:16:24.429225+00:00",
               "signal": {
                 "status": "provisional",
                 "timeframe": "5m",
-                "grade": "neutral",
-                "score": 0,
-                "observed_at": "2026-12-04T10:05:00+00:00",
-                "price_vs_20_prior_pct": -0.4481,
-                "momentum_6_pct": -0.5658,
-                "volume_ratio": 0.2382,
+                "grade": "slightly_bearish",
+                "score": -1,
+                "observed_at": "2026-12-04T10:15:00+00:00",
+                "price_vs_20_prior_pct": -0.898,
+                "momentum_6_pct": -0.7279,
+                "volume_ratio": 0.2224,
                 "evidence": {
-                  "trend_vote": 0,
+                  "trend_vote": -1,
                   "momentum_vote": -1,
-                  "directional_agreement": false,
-                  "state": "partial_direction",
+                  "directional_agreement": true,
+                  "state": "aligned",
                   "elevated_volume": false
                 },
                 "confidence": "low",
@@ -2130,15 +2130,6 @@
               "status": "ok",
               "data": {
                 "candles": [
-                  {
-                    "open_time_ms": 1796289300000,
-                    "open": 55908.5,
-                    "high": 55959.9,
-                    "low": 55106.8,
-                    "close": 55365.6,
-                    "base_volume_btc": 3838.438,
-                    "quote_volume_usdt": 212703343.16283
-                  },
                   {
                     "open_time_ms": 1796290200000,
                     "open": 55365.6,
@@ -3020,6 +3011,15 @@
                     "close": 50463.8,
                     "base_volume_btc": 1133.4742,
                     "quote_volume_usdt": 57332264.96373
+                  },
+                  {
+                    "open_time_ms": 1796378400000,
+                    "open": 50463.8,
+                    "high": 50615.4,
+                    "low": 50354.1,
+                    "close": 50393.2,
+                    "base_volume_btc": 584.3457,
+                    "quote_volume_usdt": 29484146.20991
                   }
                 ],
                 "interval": "15m",
@@ -3027,21 +3027,21 @@
                 "gap_count": 0
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:44.429737+00:00",
+              "observed_at": "2026-12-04T10:16:24.686755+00:00",
               "signal": {
                 "status": "provisional",
                 "timeframe": "15m",
-                "grade": "neutral",
-                "score": 0,
-                "observed_at": "2026-12-04T10:00:00+00:00",
-                "price_vs_20_prior_pct": -1.5528,
-                "momentum_6_pct": 0.6211,
-                "volume_ratio": 0.6182,
+                "grade": "slightly_bearish",
+                "score": -1,
+                "observed_at": "2026-12-04T10:15:00+00:00",
+                "price_vs_20_prior_pct": -1.5775,
+                "momentum_6_pct": -0.6676,
+                "volume_ratio": 0.3152,
                 "evidence": {
                   "trend_vote": -1,
-                  "momentum_vote": 1,
-                  "directional_agreement": false,
-                  "state": "conflicting",
+                  "momentum_vote": -1,
+                  "directional_agreement": true,
+                  "state": "aligned",
                   "elevated_volume": false
                 },
                 "confidence": "low",
@@ -3953,7 +3953,7 @@
                 "gap_count": 0
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:44.745728+00:00",
+              "observed_at": "2026-12-04T10:16:24.881398+00:00",
               "signal": {
                 "status": "provisional",
                 "timeframe": "30m",
@@ -4879,7 +4879,7 @@
                 "gap_count": 0
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:45.045346+00:00",
+              "observed_at": "2026-12-04T10:16:25.091096+00:00",
               "signal": {
                 "status": "provisional",
                 "timeframe": "1h",
@@ -5805,7 +5805,7 @@
                 "gap_count": 0
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:45.357186+00:00",
+              "observed_at": "2026-12-04T10:16:25.293629+00:00",
               "signal": {
                 "status": "provisional",
                 "timeframe": "4h",
@@ -6641,7 +6641,7 @@
                 "gap_count": 0
               },
               "attempts": 1,
-              "observed_at": "2026-12-04T10:08:45.684040+00:00",
+              "observed_at": "2026-12-04T10:16:25.492568+00:00",
               "signal": {
                 "status": "provisional",
                 "timeframe": "1d",
@@ -7025,172 +7025,28 @@
                 "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1Wutc&startTime=1781481600000&endTime=1788739200000&limit=100",
                 "https://api.bitget.com/api/v2/mix/market/history-candles?symbol=BTCUSDT&productType=USDT-FUTURES&granularity=1Wutc&startTime=1774224000000&endTime=1781481600000&limit=100"
               ],
-              "observed_at": "2026-12-04T10:08:44.117813+00:00"
+              "observed_at": "2026-12-04T10:16:24.429189+00:00"
             }
           },
-          "observed_at": "2026-12-04T10:08:46.883718+00:00",
+          "observed_at": "2026-12-04T10:16:26.325072+00:00",
           "scope": "Individual timeframe statuses are authoritative."
         }
       },
       "cvd_4h": {
-        "status": "ok",
+        "status": "not_collected",
         "value": null,
-        "coverage_verified": true,
-        "reason": "Both Bitget markets passed stored history coverage checks; deltas use the provider buy/sell convention.",
-        "schema_version": 2,
+        "coverage_verified": false,
+        "reason": "Local CVD journal is not configured.",
+        "schema_version": 1,
         "exchange": "bitget",
         "symbol": "BTCUSDT",
         "unit": "BTC",
-        "method": "provider_reported_buy_minus_sell",
+        "method": "observed_buy_minus_sell",
         "interval_start": "2026-12-04T04:00:00+00:00",
         "interval_end": "2026-12-04T08:00:00+00:00",
         "interval_convention": "[start,end)",
-        "observed_at": "2026-12-04T10:08:40.831329+00:00",
-        "markets": {
-          "spot": {
-            "status": "ok",
-            "value": "-104.792706",
-            "coverage_verified": true,
-            "reason": "Provider history exhausted and exact BTC/quote volumes reconciled; not independent proof of all exchange delivery or taker attribution.",
-            "unit": "BTC",
-            "observed_delta_btc": "-104.792706",
-            "observed_buy_btc": "2023.864729",
-            "observed_sell_btc": "2128.657435",
-            "trade_count": 93077,
-            "first_trade_at": "2026-12-04T04:00:00.075000+00:00",
-            "last_trade_at": "2026-12-04T07:59:59.661000+00:00",
-            "unresolved_overlapping_gaps": 49,
-            "open_overlapping_gaps": 49,
-            "latest_journal_trade_at": "2026-12-04T10:08:43.893000+00:00",
-            "latest_journal_trade_age_seconds": 0,
-            "journal_trade_status": "recent",
-            "recovery": {
-              "status": "unverified_recovery_diagnostics",
-              "reason": "candidate_requires_coverage_validation",
-              "interval_start_ms": 1796356800000,
-              "interval_end_ms": 1796371200000,
-              "pagination_exhausted": true,
-              "candle_rechecked": false,
-              "pages": 95,
-              "recovered_trades": 93077,
-              "journal_missing": 0,
-              "journal_extra": 0,
-              "journal_conflicts": 0,
-              "volume_reconciliation": {
-                "rule": "exact_decimal_equality",
-                "base_btc": {
-                  "trades": "4152.522164",
-                  "candle": "4152.522164",
-                  "difference": "0.000000",
-                  "difference_pct": "0",
-                  "exact": true
-                },
-                "quote_usdt": {
-                  "trades": "214187502.30923447",
-                  "candle": "214187502.30923447",
-                  "difference": "0E-8",
-                  "difference_pct": "0",
-                  "exact": true
-                }
-              }
-            },
-            "observed_trade_count": 93077,
-            "validated_delta_btc": "-104.792706",
-            "coverage_scope": "bitget_public_history_only",
-            "coverage_method": "bitget_history_exhaustion_and_exact_volume_v1",
-            "exchange": "bitget",
-            "symbol": "BTCUSDT",
-            "market": "spot",
-            "interval_start_ms": 1796356800000,
-            "interval_end_ms": 1796371200000,
-            "validated_buy_btc": "2023.864729",
-            "validated_sell_btc": "2128.657435",
-            "first_trade_ms": 1796356800075,
-            "last_trade_ms": 1796371199661,
-            "recovered_missing_trades": 0,
-            "timestamp_rounding_matches": 0,
-            "pagination_pages": 95,
-            "evidence_sha256": "642a7d549d79a769b6d13fee073beedb73e0b845579e778b7c084695be335f78",
-            "source_run_id": "7abe0d218dc64a72b43337c34b12000d",
-            "history_response_at": "2026-12-04T08:05:34.916000+00:00",
-            "validated_at": "2026-12-04T10:08:40.831000+00:00",
-            "side_semantics": "provider_reported_buy_sell",
-            "taker_side_verified": false
-          },
-          "usdt_futures": {
-            "status": "ok",
-            "value": "-1114.1189",
-            "coverage_verified": true,
-            "reason": "Provider history exhausted and exact BTC/quote volumes reconciled; not independent proof of all exchange delivery or taker attribution.",
-            "unit": "BTC",
-            "observed_delta_btc": "-1114.1189",
-            "observed_buy_btc": "11734.6123",
-            "observed_sell_btc": "12848.7312",
-            "trade_count": 656069,
-            "first_trade_at": "2026-12-04T04:00:00.250000+00:00",
-            "last_trade_at": "2026-12-04T07:59:59.996000+00:00",
-            "unresolved_overlapping_gaps": 84,
-            "open_overlapping_gaps": 84,
-            "latest_journal_trade_at": "2026-12-04T10:08:46.280000+00:00",
-            "latest_journal_trade_age_seconds": 0,
-            "journal_trade_status": "recent",
-            "recovery": {
-              "status": "unverified_recovery_diagnostics",
-              "reason": "candidate_requires_coverage_validation",
-              "interval_start_ms": 1796356800000,
-              "interval_end_ms": 1796371200000,
-              "pagination_exhausted": true,
-              "candle_rechecked": false,
-              "pages": 658,
-              "recovered_trades": 656069,
-              "journal_missing": 0,
-              "journal_extra": 0,
-              "journal_conflicts": 0,
-              "volume_reconciliation": {
-                "rule": "exact_decimal_equality",
-                "base_btc": {
-                  "trades": "24583.3435",
-                  "candle": "24583.3435",
-                  "difference": "0.0000",
-                  "difference_pct": "0",
-                  "exact": true
-                },
-                "quote_usdt": {
-                  "trades": "1263609003.16169",
-                  "candle": "1263609003.16169",
-                  "difference": "0.00000",
-                  "difference_pct": "0",
-                  "exact": true
-                }
-              }
-            },
-            "observed_trade_count": 656069,
-            "validated_delta_btc": "-1114.1189",
-            "coverage_scope": "bitget_public_history_only",
-            "coverage_method": "bitget_history_exhaustion_and_exact_volume_v1",
-            "exchange": "bitget",
-            "symbol": "BTCUSDT",
-            "market": "usdt_futures",
-            "interval_start_ms": 1796356800000,
-            "interval_end_ms": 1796371200000,
-            "validated_buy_btc": "11734.6123",
-            "validated_sell_btc": "12848.7312",
-            "first_trade_ms": 1796356800250,
-            "last_trade_ms": 1796371199996,
-            "recovered_missing_trades": 0,
-            "timestamp_rounding_matches": 0,
-            "pagination_pages": 658,
-            "evidence_sha256": "977f58cdbffd9d0c1afc1dc819859f38761a559dc9a729fc53a861d8b24b9355",
-            "source_run_id": "0b5f1791e72c4b50a017096ed857d9b3",
-            "history_response_at": "2026-12-04T09:47:17.485000+00:00",
-            "validated_at": "2026-12-04T10:08:40.831000+00:00",
-            "side_semantics": "provider_reported_buy_sell",
-            "taker_side_verified": false
-          }
-        },
-        "coverage_scope": "bitget_public_history_only",
-        "side_semantics": "provider_reported_buy_sell",
-        "taker_side_verified": false
+        "observed_at": "2026-12-04T10:16:22.585018+00:00",
+        "markets": {}
       },
       "cycle_history_reference": {
         "schema_version": 1,
@@ -7203,7 +7059,7 @@
         "status": "partial",
         "requested_from": "2021-01-01T00:00:00+00:00",
         "required_through": "2026-12-04T00:00:00+00:00",
-        "checked_at": "2026-12-04T10:08:46.883804+00:00",
+        "checked_at": "2026-12-04T10:16:26.325094+00:00",
         "candle_count": 2126,
         "required_days": 2163,
         "missing_days": 37,
@@ -7216,7 +7072,7 @@
       "cycle_anchor_review": {
         "status": "unavailable",
         "model_version": "archive_cycle_context_v1",
-        "checked_at": "2026-12-04T10:08:46.883804+00:00",
+        "checked_at": "2026-12-04T10:16:26.325094+00:00",
         "activation": "draft",
         "reason": "Onvolledige daghistorie vanaf de gekozen vorige cyclustop.",
         "missing_days": 37,
@@ -7225,7 +7081,7 @@
       "scenario_snapshot": {
         "schema_version": 1,
         "model_version": "two_routes_daily_weekly_v4_anchors",
-        "as_of": "2026-12-04T10:08:46.883804+00:00",
+        "as_of": "2026-12-04T10:16:26.325094+00:00",
         "horizons": {
           "swing": {
             "schema_version": 1,
@@ -7234,12 +7090,12 @@
             "timeframe": "1d",
             "label": "Swing \u00b7 dagen tot weken",
             "status": "ready",
-            "recorded_at": "2026-12-04T10:08:46.883804+00:00",
-            "source_observed_at": "2026-12-04T10:08:45.684040+00:00",
-            "reference_price": 50443.2,
+            "recorded_at": "2026-12-04T10:16:26.325094+00:00",
+            "source_observed_at": "2026-12-04T10:16:25.492568+00:00",
+            "reference_price": 50636.8,
             "reference": "bitget/BTCUSDT/USDT-FUTURES",
             "unit": "USDT",
-            "valid_until": "2026-12-04T11:08:40.831000+00:00",
+            "valid_until": "2026-12-04T11:16:22.585000+00:00",
             "candle_closed_at": "2026-12-04T00:00:00+00:00",
             "last_close": 52820.1,
             "previous_close": 58903.6,
@@ -7564,7 +7420,7 @@
               "zone_timeframe": "1d",
               "confirmation_timeframe": "4h",
               "confirmation_closed_at": "2026-12-04T08:00:00+00:00",
-              "confirmation_source_at": "2026-12-04T10:08:45.357186+00:00",
+              "confirmation_source_at": "2026-12-04T10:16:25.293629+00:00",
               "confirmation_bar": {
                 "open": 52030.6,
                 "high": 52666.0,
@@ -7578,12 +7434,12 @@
                 {
                   "price": 51754.67285714,
                   "role": "ATR-projectie",
-                  "from_reference_pct": 2.5999001989168047
+                  "from_reference_pct": 2.20762934691765
                 },
                 {
                   "price": 55098.5,
                   "role": "Eindpunt van de oorspronkelijke beweging",
-                  "from_reference_pct": 9.228795952675494
+                  "from_reference_pct": 8.811180801314444
                 }
               ],
               "next_lower": [
@@ -7747,7 +7603,7 @@
                   {
                     "price": 51754.672857142854,
                     "kind": "atr_projection",
-                    "from_reference_pct": 2.599900198922467,
+                    "from_reference_pct": 2.20762934692329,
                     "rejection_to": [
                       {
                         "price": 50637.3192,
@@ -7764,7 +7620,7 @@
                   {
                     "price": 48714.83,
                     "kind": "atr_projection",
-                    "from_reference_pct": -3.4263686681257233,
+                    "from_reference_pct": -3.7955992479777545,
                     "rejection_to": [
                       {
                         "price": 44962.4348,
@@ -7785,28 +7641,28 @@
                     "price": 50637.3192,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": 0.3848272908935302
+                    "distance_pct": 0.0010253412537908346
                   },
                   {
                     "ratio": 1.618,
                     "price": 44962.4348,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": -10.865221080343822
+                    "distance_pct": -11.206010648382204
                   },
                   {
                     "ratio": 2.618,
                     "price": 28561.03480000001,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": -43.37981174865986
+                    "distance_pct": -43.59628807507582
                   },
                   {
                     "ratio": 4.236,
                     "price": 2023.569600000017,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": -95.9884194499952
+                    "distance_pct": -96.00375695146609
                   }
                 ],
                 "source_family": "bitget_price_volume",
@@ -7877,7 +7733,7 @@
                   {
                     "price": 55098.5,
                     "kind": "range_boundary",
-                    "from_reference_pct": 9.228795952675494,
+                    "from_reference_pct": 8.811180801314444,
                     "rejection_to": [
                       {
                         "price": 50637.3192,
@@ -7894,7 +7750,7 @@
                   {
                     "price": 51754.672857142854,
                     "kind": "atr_projection",
-                    "from_reference_pct": 2.599900198922467,
+                    "from_reference_pct": 2.20762934692329,
                     "rejection_to": [
                       {
                         "price": 50637.3192,
@@ -7915,28 +7771,28 @@
                     "price": 61363.8348,
                     "role": "Gematigde terugname",
                     "kind": "fib_retracement",
-                    "distance_pct": 21.64936958797221
+                    "distance_pct": 21.18426677831142
                   },
                   {
                     "ratio": 0.236,
                     "price": 58969.2304,
                     "role": "Ondiepe terugname",
                     "kind": "fib_retracement",
-                    "distance_pct": 16.902239350398073
+                    "distance_pct": 16.455286274014156
                   },
                   {
                     "ratio": 0.0,
                     "price": 55098.5,
                     "role": "Eindpunt van de oorspronkelijke beweging",
                     "kind": "fib_retracement",
-                    "distance_pct": 9.228795952675494
+                    "distance_pct": 8.811180801314444
                   },
                   {
                     "ratio": 1.272,
                     "price": 50637.3192,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": 0.3848272908935302
+                    "distance_pct": 0.0010253412537908346
                   }
                 ],
                 "source_family": "bitget_price_volume",
@@ -8007,7 +7863,7 @@
                   {
                     "price": 71499.9,
                     "kind": "range_boundary",
-                    "from_reference_pct": 41.74338662099153,
+                    "from_reference_pct": 41.20145822800807,
                     "rejection_to": [
                       {
                         "price": 67990.00039999999,
@@ -8024,7 +7880,7 @@
                   {
                     "price": 74843.72714285713,
                     "kind": "atr_projection",
-                    "from_reference_pct": 48.372282374744536,
+                    "from_reference_pct": 47.8050096823992,
                     "rejection_to": [
                       {
                         "price": 71499.9,
@@ -8045,21 +7901,21 @@
                     "price": 65234.5652,
                     "role": "Diepe terugname; golden-ratio-zone",
                     "kind": "fib_retracement",
-                    "distance_pct": 29.322812985694814
+                    "distance_pct": 28.828372251011114
                   },
                   {
                     "ratio": 0.786,
                     "price": 67990.00039999999,
                     "role": "Verdere diepe terugname",
                     "kind": "fib_retracement",
-                    "distance_pct": 34.78526421797188
+                    "distance_pct": 34.269938858695625
                   },
                   {
                     "ratio": 1.0,
                     "price": 71499.9,
                     "role": "Volledige terugname naar het beginpunt",
                     "kind": "fib_retracement",
-                    "distance_pct": 41.74338662099153
+                    "distance_pct": 41.20145822800807
                   }
                 ],
                 "source_family": "bitget_price_volume",
@@ -8134,7 +7990,7 @@
                   {
                     "price": 74843.72714285713,
                     "kind": "atr_projection",
-                    "from_reference_pct": 48.372282374744536,
+                    "from_reference_pct": 47.8050096823992,
                     "rejection_to": [
                       {
                         "price": 71499.9,
@@ -8151,7 +8007,7 @@
                   {
                     "price": 77883.56999999999,
                     "kind": "atr_projection",
-                    "from_reference_pct": 54.39855124179274,
+                    "from_reference_pct": 53.808238277300276,
                     "rejection_to": [
                       {
                         "price": 71499.9,
@@ -8269,7 +8125,7 @@
                   {
                     "price": 51754.672857142854,
                     "kind": "atr_projection",
-                    "from_reference_pct": 2.599900198922467,
+                    "from_reference_pct": 2.20762934692329,
                     "rejection_to": [
                       {
                         "price": 50637.3192,
@@ -8286,7 +8142,7 @@
                   {
                     "price": 48714.83,
                     "kind": "atr_projection",
-                    "from_reference_pct": -3.4263686681257233,
+                    "from_reference_pct": -3.7955992479777545,
                     "rejection_to": [
                       {
                         "price": 44962.4348,
@@ -8334,7 +8190,7 @@
                   {
                     "price": 55098.5,
                     "kind": "range_boundary",
-                    "from_reference_pct": 9.228795952675494,
+                    "from_reference_pct": 8.811180801314444,
                     "rejection_to": [
                       {
                         "price": 50637.3192,
@@ -8351,7 +8207,7 @@
                   {
                     "price": 51754.672857142854,
                     "kind": "atr_projection",
-                    "from_reference_pct": 2.599900198922467,
+                    "from_reference_pct": 2.20762934692329,
                     "rejection_to": [
                       {
                         "price": 50637.3192,
@@ -8399,7 +8255,7 @@
                   {
                     "price": 71499.9,
                     "kind": "range_boundary",
-                    "from_reference_pct": 41.74338662099153,
+                    "from_reference_pct": 41.20145822800807,
                     "rejection_to": [
                       {
                         "price": 67990.00039999999,
@@ -8416,7 +8272,7 @@
                   {
                     "price": 74843.72714285713,
                     "kind": "atr_projection",
-                    "from_reference_pct": 48.372282374744536,
+                    "from_reference_pct": 47.8050096823992,
                     "rejection_to": [
                       {
                         "price": 71499.9,
@@ -8464,7 +8320,7 @@
                   {
                     "price": 74843.72714285713,
                     "kind": "atr_projection",
-                    "from_reference_pct": 48.372282374744536,
+                    "from_reference_pct": 47.8050096823992,
                     "rejection_to": [
                       {
                         "price": 71499.9,
@@ -8481,7 +8337,7 @@
                   {
                     "price": 77883.56999999999,
                     "kind": "atr_projection",
-                    "from_reference_pct": 54.39855124179274,
+                    "from_reference_pct": 53.808238277300276,
                     "rejection_to": [
                       {
                         "price": 71499.9,
@@ -9617,7 +9473,7 @@
               "position_tracked": false,
               "probability": null
             },
-            "scenario_set_id": "a2995201241ac2f55e18d185"
+            "scenario_set_id": "b2c60d8b9887dcb782d77122"
           },
           "position": {
             "schema_version": 1,
@@ -9626,12 +9482,12 @@
             "timeframe": "1w",
             "label": "Positietrade \u00b7 weken tot maanden of langer",
             "status": "ready",
-            "recorded_at": "2026-12-04T10:08:46.883804+00:00",
-            "source_observed_at": "2026-12-04T10:08:44.117813+00:00",
-            "reference_price": 50443.2,
+            "recorded_at": "2026-12-04T10:16:26.325094+00:00",
+            "source_observed_at": "2026-12-04T10:16:24.429189+00:00",
+            "reference_price": 50636.8,
             "reference": "bitget/BTCUSDT/USDT-FUTURES",
             "unit": "USDT",
-            "valid_until": "2026-12-04T11:08:40.831000+00:00",
+            "valid_until": "2026-12-04T11:16:22.585000+00:00",
             "candle_closed_at": "2026-11-30T00:00:00+00:00",
             "last_close": 59980.3,
             "previous_close": 61235.9,
@@ -9743,7 +9599,7 @@
               "zone_timeframe": "1w",
               "confirmation_timeframe": "4h",
               "confirmation_closed_at": "2026-12-04T08:00:00+00:00",
-              "confirmation_source_at": "2026-12-04T10:08:45.357186+00:00",
+              "confirmation_source_at": "2026-12-04T10:16:25.293629+00:00",
               "confirmation_bar": {
                 "open": 52030.6,
                 "high": 52666.0,
@@ -9757,24 +9613,24 @@
                 {
                   "price": 55098.5,
                   "role": "Eindpunt van de oorspronkelijke beweging",
-                  "from_reference_pct": 9.228795952675494
+                  "from_reference_pct": 8.811180801314444
                 },
                 {
                   "price": 62715.282,
                   "role": "Ondiepe terugname",
-                  "from_reference_pct": 24.328516033875736
+                  "from_reference_pct": 23.853170026541946
                 }
               ],
               "next_lower": [
                 {
                   "price": 46852.75071429,
                   "role": "ATR-projectie",
-                  "from_zone_pct": -7.117806336057186
+                  "from_zone_pct": -7.472923418758692
                 },
                 {
                   "price": 46319.836,
                   "role": "Tweepunts-extensie; extrapolatie",
-                  "from_zone_pct": -8.174271259555288
+                  "from_zone_pct": -8.525349153185036
                 }
               ],
               "all_levels": [
@@ -9915,7 +9771,7 @@
                   {
                     "price": 46852.750714285714,
                     "kind": "atr_projection",
-                    "from_reference_pct": -7.11780633606568,
+                    "from_reference_pct": -7.472923418767163,
                     "rejection_to": [
                       {
                         "price": 46319.836,
@@ -9932,7 +9788,7 @@
                   {
                     "price": 39356.615000000005,
                     "kind": "atr_projection",
-                    "from_reference_pct": -21.978353871284916,
+                    "from_reference_pct": -22.276654527932248,
                     "rejection_to": [
                       {
                         "price": 35152.859,
@@ -9953,21 +9809,21 @@
                     "price": 46319.836,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": -8.174271259555288
+                    "distance_pct": -8.525349153185036
                   },
                   {
                     "ratio": 1.618,
                     "price": 35152.859,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": -30.311996463348876
+                    "distance_pct": -30.57843505118808
                   },
                   {
                     "ratio": 2.618,
                     "price": 2878.3589999999967,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": -94.29386121419736
+                    "distance_pct": -94.31567753096563
                   }
                 ],
                 "source_family": "bitget_price_volume",
@@ -10038,7 +9894,7 @@
                   {
                     "price": 55098.5,
                     "kind": "range_boundary",
-                    "from_reference_pct": 9.228795952675494,
+                    "from_reference_pct": 8.811180801314444,
                     "rejection_to": [
                       {
                         "price": 46319.836,
@@ -10055,7 +9911,7 @@
                   {
                     "price": 46852.750714285714,
                     "kind": "atr_projection",
-                    "from_reference_pct": -7.11780633606568,
+                    "from_reference_pct": -7.472923418767163,
                     "rejection_to": [
                       {
                         "price": 46319.836,
@@ -10076,28 +9932,28 @@
                     "price": 67427.359,
                     "role": "Gematigde terugname",
                     "kind": "fib_retracement",
-                    "distance_pct": 33.669868287499604
+                    "distance_pct": 33.158807428589476
                   },
                   {
                     "ratio": 0.236,
                     "price": 62715.282,
                     "role": "Ondiepe terugname",
                     "kind": "fib_retracement",
-                    "distance_pct": 24.328516033875736
+                    "distance_pct": 23.853170026541946
                   },
                   {
                     "ratio": 0.0,
                     "price": 55098.5,
                     "role": "Eindpunt van de oorspronkelijke beweging",
                     "kind": "fib_retracement",
-                    "distance_pct": 9.228795952675494
+                    "distance_pct": 8.811180801314444
                   },
                   {
                     "ratio": 1.272,
                     "price": 46319.836,
                     "kind": "fib_extension",
                     "role": "Tweepunts-extensie; extrapolatie",
-                    "distance_pct": -8.174271259555288
+                    "distance_pct": -8.525349153185036
                   }
                 ],
                 "source_family": "bitget_price_volume",
@@ -10168,7 +10024,7 @@
                   {
                     "price": 87373.0,
                     "kind": "range_boundary",
-                    "from_reference_pct": 73.21066070352398,
+                    "from_reference_pct": 72.54842328109201,
                     "rejection_to": [
                       {
                         "price": 80466.257,
@@ -10185,7 +10041,7 @@
                   {
                     "price": 95618.7492857143,
                     "kind": "atr_projection",
-                    "from_reference_pct": 89.55726299226517,
+                    "from_reference_pct": 88.83252750117363,
                     "rejection_to": [
                       {
                         "price": 87373.0,
@@ -10206,21 +10062,21 @@
                     "price": 75044.141,
                     "role": "Diepe terugname; golden-ratio-zone",
                     "kind": "fib_retracement",
-                    "distance_pct": 48.76958836869987
+                    "distance_pct": 48.20079665381698
                   },
                   {
                     "ratio": 0.786,
                     "price": 80466.257,
                     "role": "Verdere diepe terugname",
                     "kind": "fib_retracement",
-                    "distance_pct": 59.51854164684241
+                    "distance_pct": 58.908653390419595
                   },
                   {
                     "ratio": 1.0,
                     "price": 87373.0,
                     "role": "Volledige terugname naar het beginpunt",
                     "kind": "fib_retracement",
-                    "distance_pct": 73.21066070352398
+                    "distance_pct": 72.54842328109201
                   }
                 ],
                 "source_family": "bitget_price_volume",
@@ -10295,7 +10151,7 @@
                   {
                     "price": 95618.7492857143,
                     "kind": "atr_projection",
-                    "from_reference_pct": 89.55726299226517,
+                    "from_reference_pct": 88.83252750117363,
                     "rejection_to": [
                       {
                         "price": 87373.0,
@@ -10312,7 +10168,7 @@
                   {
                     "price": 103114.88500000001,
                     "kind": "atr_projection",
-                    "from_reference_pct": 104.4178105274844,
+                    "from_reference_pct": 103.63625861033871,
                     "rejection_to": [
                       {
                         "price": 87373.0,
@@ -10430,7 +10286,7 @@
                   {
                     "price": 46852.750714285714,
                     "kind": "atr_projection",
-                    "from_reference_pct": -7.11780633606568,
+                    "from_reference_pct": -7.472923418767163,
                     "rejection_to": [
                       {
                         "price": 46319.836,
@@ -10447,7 +10303,7 @@
                   {
                     "price": 39356.615000000005,
                     "kind": "atr_projection",
-                    "from_reference_pct": -21.978353871284916,
+                    "from_reference_pct": -22.276654527932248,
                     "rejection_to": [
                       {
                         "price": 35152.859,
@@ -10495,7 +10351,7 @@
                   {
                     "price": 55098.5,
                     "kind": "range_boundary",
-                    "from_reference_pct": 9.228795952675494,
+                    "from_reference_pct": 8.811180801314444,
                     "rejection_to": [
                       {
                         "price": 46319.836,
@@ -10512,7 +10368,7 @@
                   {
                     "price": 46852.750714285714,
                     "kind": "atr_projection",
-                    "from_reference_pct": -7.11780633606568,
+                    "from_reference_pct": -7.472923418767163,
                     "rejection_to": [
                       {
                         "price": 46319.836,
@@ -10560,7 +10416,7 @@
                   {
                     "price": 87373.0,
                     "kind": "range_boundary",
-                    "from_reference_pct": 73.21066070352398,
+                    "from_reference_pct": 72.54842328109201,
                     "rejection_to": [
                       {
                         "price": 80466.257,
@@ -10577,7 +10433,7 @@
                   {
                     "price": 95618.7492857143,
                     "kind": "atr_projection",
-                    "from_reference_pct": 89.55726299226517,
+                    "from_reference_pct": 88.83252750117363,
                     "rejection_to": [
                       {
                         "price": 87373.0,
@@ -10625,7 +10481,7 @@
                   {
                     "price": 95618.7492857143,
                     "kind": "atr_projection",
-                    "from_reference_pct": 89.55726299226517,
+                    "from_reference_pct": 88.83252750117363,
                     "rejection_to": [
                       {
                         "price": 87373.0,
@@ -10642,7 +10498,7 @@
                   {
                     "price": 103114.88500000001,
                     "kind": "atr_projection",
-                    "from_reference_pct": 104.4178105274844,
+                    "from_reference_pct": 103.63625861033871,
                     "rejection_to": [
                       {
                         "price": 87373.0,
@@ -11248,25 +11104,33 @@
               "position_tracked": false,
               "probability": null
             },
-            "scenario_set_id": "9b54e31c0db6ac2136da00e5"
+            "scenario_set_id": "597dd29c37454a9c511b1c69"
           }
         }
       },
       "analysis_quality": {
         "schema_version": 1,
-        "checked_at": "2026-12-04T10:08:46.883804+00:00",
-        "measurement_at": "2026-12-04T10:08:46.883804+00:00",
+        "checked_at": "2026-12-04T10:16:26.325094+00:00",
+        "measurement_at": "2026-12-04T10:16:26.325094+00:00",
         "valid_until": "2026-12-04T12:00:00+00:00",
         "scenario_processing": "consistent",
-        "status": "ready_for_scoped_report",
+        "status": "degraded",
         "price_structure": "available",
-        "bitget_interval_delta": "available",
-        "verified_delta_markets": [
-          "spot",
-          "usdt_futures"
-        ],
+        "bitget_interval_delta": "unavailable",
+        "verified_delta_markets": [],
         "macro_cycle_verdict": "requires_separate_macro_evidence",
-        "issues": [],
+        "issues": [
+          {
+            "code": "cvd_spot",
+            "detail": "no_verified_history",
+            "action": "Controleer historische pagina\u2019s en volumeverschil; herprobeer via bestaande NAS-upload."
+          },
+          {
+            "code": "cvd_usdt_futures",
+            "detail": "no_verified_history",
+            "action": "Controleer historische pagina\u2019s en volumeverschil; herprobeer via bestaande NAS-upload."
+          }
+        ],
         "interpretation": "Gebruik geldige onderdelen met hun eigen scope; ontbrekend is geen neutraal oordeel."
       }
     },
