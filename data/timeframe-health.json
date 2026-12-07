@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T02:12:14.489742+00:00",
+  "updated_at": "2026-12-07T02:41:11.798794+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -13,33 +13,33 @@
       "confidence": "low",
       "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 46296.9,
+      "candle_close_price": 46915.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-07T01:55:00+00:00",
+      "observed_at": "2026-12-07T02:35:00+00:00",
       "error": null
     },
     "15m": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "neutral",
+      "grade": "slightly_bullish",
       "confidence": "low",
-      "evidence_state": "partial_direction",
+      "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 46149.0,
+      "candle_close_price": 47040.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-07T01:45:00+00:00",
+      "observed_at": "2026-12-07T02:30:00+00:00",
       "error": null
     },
     "30m": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "neutral",
+      "grade": "slightly_bullish",
       "confidence": "low",
-      "evidence_state": "partial_direction",
+      "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 46112.7,
+      "candle_close_price": 47040.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-07T01:30:00+00:00",
+      "observed_at": "2026-12-07T02:30:00+00:00",
       "error": null
     },
     "1h": {
@@ -49,9 +49,9 @@
       "confidence": "low",
       "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 46165.0,
+      "candle_close_price": 46579.6,
       "closed_candles": 99,
-      "observed_at": "2026-12-07T01:00:00+00:00",
+      "observed_at": "2026-12-07T02:00:00+00:00",
       "error": null
     },
     "4h": {
