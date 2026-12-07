@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "coverage_24h": {
-    "window_start": "2026-12-06T16:08:56.002963+00:00",
-    "window_end": "2026-12-07T16:08:56.002963+00:00",
+    "window_start": "2026-12-06T16:42:48.047673+00:00",
+    "window_end": "2026-12-07T16:42:48.047673+00:00",
     "first_retained_at": "2026-10-22T15:34:27.047744+00:00",
     "interval_seconds": 1800,
     "expected_snapshots": 48,
@@ -15,29 +15,26 @@
     "max_window_gap_seconds": 5898,
     "status": "gaps_detected"
   },
-  "checked_at": "2026-12-07T16:08:56.002963+00:00",
-  "last_snapshot_at": "2026-12-07T16:08:53.406444+00:00",
+  "checked_at": "2026-12-07T16:42:48.047673+00:00",
+  "last_snapshot_at": "2026-12-07T16:42:45.020292+00:00",
   "age_seconds": 3,
   "max_age_seconds": 3600,
   "status": "current",
   "analysis_quality": {
     "current": {
       "schema_version": 1,
-      "checked_at": "2026-12-07T16:08:56.002963+00:00",
-      "measurement_at": "2026-12-07T16:08:13.884333+00:00",
+      "checked_at": "2026-12-07T16:42:48.047673+00:00",
+      "measurement_at": "2026-12-07T16:41:18.039722+00:00",
       "valid_until": "2026-12-07T20:00:00+00:00",
       "scenario_processing": "consistent",
       "status": "degraded",
       "price_structure": "available",
       "bitget_interval_delta": "unavailable",
-      "verified_delta_markets": [],
+      "verified_delta_markets": [
+        "spot"
+      ],
       "macro_cycle_verdict": "requires_separate_macro_evidence",
       "issues": [
-        {
-          "code": "cvd_spot",
-          "detail": "candle_volume_mismatch",
-          "action": "Controleer historische pagina\u2019s en volumeverschil; herprobeer via bestaande NAS-upload."
-        },
         {
           "code": "cvd_usdt_futures",
           "detail": "time_budget_exhausted",
