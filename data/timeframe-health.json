@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:46:37.078432+00:00",
+  "updated_at": "2026-12-10T05:11:44.897819+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -13,33 +13,33 @@
       "confidence": "low",
       "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 48955.1,
+      "candle_close_price": 48764.2,
       "closed_candles": 99,
-      "observed_at": "2026-12-10T04:40:00+00:00",
+      "observed_at": "2026-12-10T05:05:00+00:00",
       "error": null
     },
     "15m": {
-      "status": "ok",
-      "signal_status": "provisional",
-      "grade": "neutral",
-      "confidence": "low",
-      "evidence_state": "partial_direction",
-      "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 48789.4,
-      "closed_candles": 99,
-      "observed_at": "2026-12-10T04:30:00+00:00",
-      "error": null
-    },
-    "30m": {
       "status": "ok",
       "signal_status": "provisional",
       "grade": "slightly_bearish",
       "confidence": "low",
       "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 48789.4,
+      "candle_close_price": 48791.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-10T04:30:00+00:00",
+      "observed_at": "2026-12-10T05:00:00+00:00",
+      "error": null
+    },
+    "30m": {
+      "status": "ok",
+      "signal_status": "provisional",
+      "grade": "neutral",
+      "confidence": "low",
+      "evidence_state": "partial_direction",
+      "model_version": "multi_tf_evidence_v0.2",
+      "candle_close_price": 48791.1,
+      "closed_candles": 99,
+      "observed_at": "2026-12-10T05:00:00+00:00",
       "error": null
     },
     "1h": {
@@ -49,9 +49,9 @@
       "confidence": "low",
       "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 48873.3,
+      "candle_close_price": 48791.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-10T04:00:00+00:00",
+      "observed_at": "2026-12-10T05:00:00+00:00",
       "error": null
     },
     "4h": {
