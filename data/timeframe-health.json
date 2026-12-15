@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T09:14:27.240291+00:00",
+  "updated_at": "2026-12-15T09:53:14.607111+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -9,25 +9,25 @@
     "5m": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "slightly_bullish",
+      "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "aligned",
+      "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 44670.1,
+      "candle_close_price": 44773.4,
       "closed_candles": 99,
-      "observed_at": "2026-12-15T09:10:00+00:00",
+      "observed_at": "2026-12-15T09:50:00+00:00",
       "error": null
     },
     "15m": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "neutral",
+      "grade": "slightly_bullish",
       "confidence": "low",
-      "evidence_state": "partial_direction",
+      "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 44554.7,
+      "candle_close_price": 44723.7,
       "closed_candles": 99,
-      "observed_at": "2026-12-15T09:00:00+00:00",
+      "observed_at": "2026-12-15T09:45:00+00:00",
       "error": null
     },
     "30m": {
@@ -35,11 +35,11 @@
       "signal_status": "provisional",
       "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "partial_direction",
+      "evidence_state": "conflicting",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 44554.7,
+      "candle_close_price": 44664.2,
       "closed_candles": 99,
-      "observed_at": "2026-12-15T09:00:00+00:00",
+      "observed_at": "2026-12-15T09:30:00+00:00",
       "error": null
     },
     "1h": {
