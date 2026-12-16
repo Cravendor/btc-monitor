@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
   "coverage_24h": {
-    "window_start": "2026-12-15T13:12:34.110806+00:00",
-    "window_end": "2026-12-16T13:12:34.110806+00:00",
+    "window_start": "2026-12-15T14:19:19.048392+00:00",
+    "window_end": "2026-12-16T14:19:19.048392+00:00",
     "first_retained_at": "2026-10-22T15:34:27.047744+00:00",
     "interval_seconds": 1800,
     "expected_snapshots": 48,
-    "observed_snapshots": 38,
+    "observed_snapshots": 37,
     "observed_intervals": 36,
     "history_unavailable_intervals": 0,
     "missing_measurement_intervals": 12,
@@ -15,32 +15,27 @@
     "max_window_gap_seconds": 6876,
     "status": "gaps_detected"
   },
-  "checked_at": "2026-12-16T13:12:34.110806+00:00",
-  "last_snapshot_at": "2026-12-16T13:12:31.680538+00:00",
-  "age_seconds": 2,
+  "checked_at": "2026-12-16T14:19:19.048392+00:00",
+  "last_snapshot_at": "2026-12-16T14:19:16.078085+00:00",
+  "age_seconds": 3,
   "max_age_seconds": 3600,
   "status": "current",
   "analysis_quality": {
     "current": {
       "schema_version": 1,
-      "checked_at": "2026-12-16T13:12:34.110806+00:00",
-      "measurement_at": "2026-12-16T13:11:33.732139+00:00",
+      "checked_at": "2026-12-16T14:19:19.048392+00:00",
+      "measurement_at": "2026-12-16T14:04:18.020411+00:00",
       "valid_until": "2026-12-16T16:00:00+00:00",
       "scenario_processing": "consistent",
-      "status": "degraded",
+      "status": "ready_for_scoped_report",
       "price_structure": "available",
-      "bitget_interval_delta": "unavailable",
+      "bitget_interval_delta": "available",
       "verified_delta_markets": [
-        "spot"
+        "spot",
+        "usdt_futures"
       ],
       "macro_cycle_verdict": "requires_separate_macro_evidence",
-      "issues": [
-        {
-          "code": "cvd_usdt_futures",
-          "detail": "time_budget_exhausted",
-          "action": "Controleer historische pagina\u2019s en volumeverschil; herprobeer via bestaande NAS-upload."
-        }
-      ],
+      "issues": [],
       "interpretation": "Gebruik geldige onderdelen met hun eigen scope; ontbrekend is geen neutraal oordeel."
     },
     "recurring_blockers": [],
