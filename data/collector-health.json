@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "coverage_24h": {
-    "window_start": "2026-12-17T21:42:04.959638+00:00",
-    "window_end": "2026-12-18T21:42:04.959638+00:00",
+    "window_start": "2026-12-17T22:12:18.799026+00:00",
+    "window_end": "2026-12-18T22:12:18.799026+00:00",
     "first_retained_at": "2026-10-22T15:34:27.047744+00:00",
     "interval_seconds": 1800,
     "expected_snapshots": 48,
@@ -15,16 +15,16 @@
     "max_window_gap_seconds": 5147,
     "status": "gaps_detected"
   },
-  "checked_at": "2026-12-18T21:42:04.959638+00:00",
-  "last_snapshot_at": "2026-12-18T21:42:02.483897+00:00",
+  "checked_at": "2026-12-18T22:12:18.799026+00:00",
+  "last_snapshot_at": "2026-12-18T22:12:16.311284+00:00",
   "age_seconds": 2,
   "max_age_seconds": 3600,
   "status": "current",
   "analysis_quality": {
     "current": {
       "schema_version": 1,
-      "checked_at": "2026-12-18T21:42:04.959638+00:00",
-      "measurement_at": "2026-12-18T21:38:05.153846+00:00",
+      "checked_at": "2026-12-18T22:12:18.799026+00:00",
+      "measurement_at": "2026-12-18T22:08:29.510816+00:00",
       "valid_until": "2026-12-19T00:00:00+00:00",
       "scenario_processing": "consistent",
       "status": "ready_for_scoped_report",
