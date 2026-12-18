@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T20:11:03.217131+00:00",
+  "updated_at": "2026-12-18T20:44:53.544633+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -13,9 +13,9 @@
       "confidence": "low",
       "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 45677.5,
+      "candle_close_price": 45571.4,
       "closed_candles": 99,
-      "observed_at": "2026-12-18T20:05:00+00:00",
+      "observed_at": "2026-12-18T20:40:00+00:00",
       "error": null
     },
     "15m": {
@@ -23,11 +23,11 @@
       "signal_status": "provisional",
       "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "partial_direction",
+      "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 45765.0,
+      "candle_close_price": 45659.8,
       "closed_candles": 99,
-      "observed_at": "2026-12-18T20:00:00+00:00",
+      "observed_at": "2026-12-18T20:30:00+00:00",
       "error": null
     },
     "30m": {
@@ -37,9 +37,9 @@
       "confidence": "low",
       "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 45765.0,
+      "candle_close_price": 45659.8,
       "closed_candles": 99,
-      "observed_at": "2026-12-18T20:00:00+00:00",
+      "observed_at": "2026-12-18T20:30:00+00:00",
       "error": null
     },
     "1h": {
