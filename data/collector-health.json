@@ -1,33 +1,33 @@
 {
   "schema_version": 3,
   "coverage_24h": {
-    "window_start": "2026-12-18T18:06:29.022596+00:00",
-    "window_end": "2026-12-19T18:06:29.022596+00:00",
+    "window_start": "2026-12-18T18:36:11.359099+00:00",
+    "window_end": "2026-12-19T18:36:11.359099+00:00",
     "first_retained_at": "2026-10-22T15:34:27.047744+00:00",
     "interval_seconds": 1800,
     "expected_snapshots": 48,
     "observed_snapshots": 48,
-    "observed_intervals": 46,
+    "observed_intervals": 45,
     "history_unavailable_intervals": 0,
-    "missing_measurement_intervals": 2,
-    "coverage_percent": 95.8,
+    "missing_measurement_intervals": 3,
+    "coverage_percent": 93.8,
     "max_observed_gap_seconds": 4638,
     "max_window_gap_seconds": 4638,
     "status": "gaps_detected"
   },
-  "checked_at": "2026-12-19T18:06:29.022596+00:00",
-  "last_snapshot_at": "2026-12-19T18:06:26.616516+00:00",
-  "age_seconds": 2,
+  "checked_at": "2026-12-19T18:36:11.359099+00:00",
+  "last_snapshot_at": "2026-12-19T18:36:08.461154+00:00",
+  "age_seconds": 3,
   "max_age_seconds": 3600,
   "status": "current",
   "analysis_quality": {
     "current": {
       "schema_version": 1,
-      "checked_at": "2026-12-19T18:06:29.022596+00:00",
-      "measurement_at": "2026-12-19T18:04:57.887582+00:00",
+      "checked_at": "2026-12-19T18:36:11.359099+00:00",
+      "measurement_at": "2026-12-19T18:34:35.156539+00:00",
       "valid_until": "2026-12-19T20:00:00+00:00",
       "scenario_processing": "consistent",
-      "status": "degraded",
+      "status": "ready_for_scoped_report",
       "price_structure": "available",
       "bitget_interval_delta": "available",
       "verified_delta_markets": [
@@ -35,16 +35,7 @@
         "usdt_futures"
       ],
       "macro_cycle_verdict": "requires_separate_macro_evidence",
-      "issues": [
-        {
-          "code": "metric_stablecoins",
-          "action": "Herstel bron of verwerking van dit meetonderdeel."
-        },
-        {
-          "code": "metric_coinbase_premium_proxy",
-          "action": "Herstel bron of verwerking van dit meetonderdeel."
-        }
-      ],
+      "issues": [],
       "interpretation": "Gebruik geldige onderdelen met hun eigen scope; ontbrekend is geen neutraal oordeel."
     },
     "recurring_blockers": [],
