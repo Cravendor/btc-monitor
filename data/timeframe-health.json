@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:40:53.418329+00:00",
+  "updated_at": "2026-12-22T12:10:40.630269+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -11,11 +11,11 @@
       "signal_status": "provisional",
       "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "no_direction",
+      "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 45475.4,
+      "candle_close_price": 45251.6,
       "closed_candles": 99,
-      "observed_at": "2026-12-22T11:35:00+00:00",
+      "observed_at": "2026-12-22T12:05:00+00:00",
       "error": null
     },
     "15m": {
@@ -25,21 +25,21 @@
       "confidence": "low",
       "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 45506.3,
+      "candle_close_price": 45248.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-22T11:30:00+00:00",
+      "observed_at": "2026-12-22T12:00:00+00:00",
       "error": null
     },
     "30m": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "slightly_bullish",
+      "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "aligned",
+      "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 45506.3,
+      "candle_close_price": 45248.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-22T11:30:00+00:00",
+      "observed_at": "2026-12-22T12:00:00+00:00",
       "error": null
     },
     "1h": {
@@ -49,21 +49,21 @@
       "confidence": "low",
       "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 45585.7,
+      "candle_close_price": 45248.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-22T11:00:00+00:00",
+      "observed_at": "2026-12-22T12:00:00+00:00",
       "error": null
     },
     "4h": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "bearish",
+      "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "aligned",
+      "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 44931.5,
+      "candle_close_price": 45248.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-22T08:00:00+00:00",
+      "observed_at": "2026-12-22T12:00:00+00:00",
       "error": null
     },
     "1d": {
