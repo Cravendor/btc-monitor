@@ -1,31 +1,31 @@
 {
   "schema_version": 3,
   "coverage_24h": {
-    "window_start": "2026-12-23T16:43:25.513749+00:00",
-    "window_end": "2026-12-24T16:43:25.513749+00:00",
+    "window_start": "2026-12-23T21:10:01.392040+00:00",
+    "window_end": "2026-12-24T21:10:01.392040+00:00",
     "first_retained_at": "2026-10-22T15:34:27.047744+00:00",
     "interval_seconds": 1800,
     "expected_snapshots": 48,
-    "observed_snapshots": 47,
-    "observed_intervals": 45,
+    "observed_snapshots": 39,
+    "observed_intervals": 37,
     "history_unavailable_intervals": 0,
-    "missing_measurement_intervals": 3,
-    "coverage_percent": 93.8,
-    "max_observed_gap_seconds": 4547,
-    "max_window_gap_seconds": 4547,
+    "missing_measurement_intervals": 11,
+    "coverage_percent": 77.1,
+    "max_observed_gap_seconds": 15988,
+    "max_window_gap_seconds": 15988,
     "status": "gaps_detected"
   },
-  "checked_at": "2026-12-24T16:43:25.513749+00:00",
-  "last_snapshot_at": "2026-12-24T16:43:22.885818+00:00",
-  "age_seconds": 3,
+  "checked_at": "2026-12-24T21:10:01.392040+00:00",
+  "last_snapshot_at": "2026-12-24T21:09:51.200862+00:00",
+  "age_seconds": 10,
   "max_age_seconds": 3600,
   "status": "current",
   "analysis_quality": {
     "current": {
       "schema_version": 1,
-      "checked_at": "2026-12-24T16:43:25.513749+00:00",
-      "measurement_at": "2026-12-24T16:41:32.048899+00:00",
-      "valid_until": "2026-12-24T20:00:00+00:00",
+      "checked_at": "2026-12-24T21:10:01.392040+00:00",
+      "measurement_at": "2026-12-24T21:08:48.590221+00:00",
+      "valid_until": "2026-12-25T00:00:00+00:00",
       "scenario_processing": "consistent",
       "status": "degraded",
       "price_structure": "available",
@@ -43,7 +43,13 @@
       ],
       "interpretation": "Gebruik geldige onderdelen met hun eigen scope; ontbrekend is geen neutraal oordeel."
     },
-    "recurring_blockers": [],
+    "recurring_blockers": [
+      {
+        "code": "cvd_usdt_futures",
+        "affected_closed_intervals": 2,
+        "action": "Terugkerende blokkade: onderzoek en volg herstel; niet alleen ONTBREEKT herhalen."
+      }
+    ],
     "report_findings": [],
     "scope": "Engineering en rapportconsistentie; geen bewijs van voorspellende kwaliteit."
   }
