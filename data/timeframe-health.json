@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T11:36:56.110453+00:00",
+  "updated_at": "2026-12-26T12:07:24.153404+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -13,9 +13,9 @@
       "confidence": "low",
       "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49230.0,
+      "candle_close_price": 49291.9,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T11:35:00+00:00",
+      "observed_at": "2026-12-26T12:05:00+00:00",
       "error": null
     },
     "15m": {
@@ -25,9 +25,9 @@
       "confidence": "low",
       "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49258.3,
+      "candle_close_price": 49261.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T11:30:00+00:00",
+      "observed_at": "2026-12-26T12:00:00+00:00",
       "error": null
     },
     "30m": {
@@ -37,9 +37,9 @@
       "confidence": "low",
       "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49258.3,
+      "candle_close_price": 49261.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T11:30:00+00:00",
+      "observed_at": "2026-12-26T12:00:00+00:00",
       "error": null
     },
     "1h": {
@@ -49,9 +49,9 @@
       "confidence": "low",
       "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49360.6,
+      "candle_close_price": 49261.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T11:00:00+00:00",
+      "observed_at": "2026-12-26T12:00:00+00:00",
       "error": null
     },
     "4h": {
@@ -61,9 +61,9 @@
       "confidence": "low",
       "evidence_state": "conflicting",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49200.1,
+      "candle_close_price": 49261.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T08:00:00+00:00",
+      "observed_at": "2026-12-26T12:00:00+00:00",
       "error": null
     },
     "1d": {
