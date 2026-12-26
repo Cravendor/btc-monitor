@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:36:04.644704+00:00",
+  "updated_at": "2026-12-26T20:06:21.515280+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -13,9 +13,9 @@
       "confidence": "low",
       "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49442.7,
+      "candle_close_price": 49438.1,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T19:30:00+00:00",
+      "observed_at": "2026-12-26T20:05:00+00:00",
       "error": null
     },
     "15m": {
@@ -25,9 +25,9 @@
       "confidence": "low",
       "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49442.7,
+      "candle_close_price": 49473.8,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T19:30:00+00:00",
+      "observed_at": "2026-12-26T20:00:00+00:00",
       "error": null
     },
     "30m": {
@@ -37,21 +37,21 @@
       "confidence": "low",
       "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49442.7,
+      "candle_close_price": 49473.8,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T19:30:00+00:00",
+      "observed_at": "2026-12-26T20:00:00+00:00",
       "error": null
     },
     "1h": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "slightly_bullish",
+      "grade": "neutral",
       "confidence": "low",
-      "evidence_state": "aligned",
+      "evidence_state": "no_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49603.0,
+      "candle_close_price": 49473.8,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T19:00:00+00:00",
+      "observed_at": "2026-12-26T20:00:00+00:00",
       "error": null
     },
     "4h": {
@@ -61,9 +61,9 @@
       "confidence": "low",
       "evidence_state": "partial_direction",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 49352.8,
+      "candle_close_price": 49473.8,
       "closed_candles": 99,
-      "observed_at": "2026-12-26T16:00:00+00:00",
+      "observed_at": "2026-12-26T20:00:00+00:00",
       "error": null
     },
     "1d": {
