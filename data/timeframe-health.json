@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T05:37:26.014140+00:00",
+  "updated_at": "2026-12-30T06:07:56.574891+00:00",
   "exchange": "bitget",
   "market": "USDT-FUTURES",
   "symbol": "BTCUSDT",
@@ -13,9 +13,9 @@
       "confidence": "low",
       "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 48554.8,
+      "candle_close_price": 48811.4,
       "closed_candles": 99,
-      "observed_at": "2026-12-30T05:35:00+00:00",
+      "observed_at": "2026-12-30T06:05:00+00:00",
       "error": null
     },
     "15m": {
@@ -25,9 +25,9 @@
       "confidence": "low",
       "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 48687.5,
+      "candle_close_price": 48652.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-30T05:30:00+00:00",
+      "observed_at": "2026-12-30T06:00:00+00:00",
       "error": null
     },
     "30m": {
@@ -37,21 +37,21 @@
       "confidence": "low",
       "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 48687.5,
+      "candle_close_price": 48652.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-30T05:30:00+00:00",
+      "observed_at": "2026-12-30T06:00:00+00:00",
       "error": null
     },
     "1h": {
       "status": "ok",
       "signal_status": "provisional",
-      "grade": "neutral",
+      "grade": "slightly_bullish",
       "confidence": "low",
-      "evidence_state": "partial_direction",
+      "evidence_state": "aligned",
       "model_version": "multi_tf_evidence_v0.2",
-      "candle_close_price": 47906.3,
+      "candle_close_price": 48652.0,
       "closed_candles": 99,
-      "observed_at": "2026-12-30T05:00:00+00:00",
+      "observed_at": "2026-12-30T06:00:00+00:00",
       "error": null
     },
     "4h": {
